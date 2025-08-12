@@ -60,8 +60,8 @@ $(document).ready(function () {
 document.addEventListener('visibilitychange',
     function () {
         if (document.visibilityState === "visible") {
-            document.title = "Portfolio | Guru Teja";
-            $("#favicon").attr("href", "assets/images/favicon.png");
+            document.title = "Portfolio | Tata Gayatri";
+            $("#favicon").attr("href", "assets/images/favicon1.png");
         }
         else {
             document.title = "Come Back To Portfolio";
@@ -72,7 +72,7 @@ document.addEventListener('visibilitychange',
 
 // <!-- typed js effect starts -->
 var typed = new Typed(".typing-text", {
-    strings: ["Data Analytics", "Data Science", "Generative AI", "Full Stack Development", "Web Development"],
+    strings: ["Full Stack Development", "Web Development","Android App Development using Python", "Artificial Intelligence"],
     loop: true,
     typeSpeed: 50,
     backSpeed: 25,

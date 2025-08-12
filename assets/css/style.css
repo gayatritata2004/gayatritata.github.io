@@ -377,12 +377,12 @@ header .navbar ul li a:hover {
   height: auto;
   border-radius: 5%;
   box-shadow: 0 5px 10px rgba(0, 0, 0, 0.6);
-  mix-blend-mode: luminosity;
+  mix-blend-mode: normal;
   transition: 0.3s;
   cursor: pointer;
 }
 .about .row .image img:hover {
-  mix-blend-mode: normal;
+  mix-blend-mode: luminosity;
 }
 .about .row .content {
   flex: 1 1 45rem;
@@ -506,7 +506,8 @@ header .navbar ul li a:hover {
 }
 .skills .container .bar:hover {
   box-shadow: 0 8px 10px rgba(0, 2, 68, 0.8) !important;
-  background-color: rgba(0, 0, 0, 0.9) !important;
+  background-color: white !important;
+  color:black;
 }
 .skills .container .bar .info {
   display: flex;
@@ -542,6 +543,7 @@ header .navbar ul li a:hover {
   }
 }
 /* skills media queries ends*/
+
 /* skills section ends */
 
 /* education section starts */
@@ -675,7 +677,7 @@ header .navbar ul li a:hover {
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
   position: relative;
   overflow: hidden;
-  height: 30rem;
+  height: 31rem;
 }
 .work .box-container .box img {
   height: 100%;
@@ -1285,3 +1287,90 @@ form .button-area {
   top: calc(100% - 12rem);
 }
 /* scroll top ends */
+
+/* extra-curricular section - inherits experience styling */
+#extra-curricular .timeline::after {
+  background: black; /* Different color to distinguish */
+}
+#extra-curricular .content {
+  background-color: #f68c09; /* So it contrasts with internships */
+}
+#extra-curricular .container::after {
+  border: 4px solid #f68c09; /* Blue highlight circle */
+  color: black;
+}
+
+/* Optional: Change icon color and hover effect for variety */
+#extra-curricular .content .desc h3 {
+  color: blue;
+  font-size: 1.4rem;
+}
+#extra-curricular .content .desc p {
+  color: #f0f0f0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+
+
+.award {
+  padding: 60px 20px;
+  background: #fdfdfd;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.award .heading {
+  font-size: 4rem;
+  color: black;
+  margin-bottom: 40px;
+}
+
+.award-box {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #fcad2f;
+  border-left: 6px solid #141414;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 30px 25px;
+  text-align: left;
+}
+
+.award-box h3 {
+  font-size: 3rem;
+  color:rgb(0, 0, 0);
+  margin-bottom: 10px;
+}
+
+.award-box h4 {
+  font-size: 2rem;
+  color: blue;
+  margin-bottom: 15px;
+}
+
+.award-box p {
+  font-size: 1.3rem;
+  color: white;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .award .heading {
+    font-size: 1.8rem;
+  }
+
+  .award-box {
+    padding: 20px;
+  }
+
+  .award-box h3,
+  .award-box h4 {
+    font-size: 1.2rem;
+  }
+
+  .award-box p {
+    font-size: 1rem;
+  }
+}
+
